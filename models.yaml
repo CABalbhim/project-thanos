@@ -1,0 +1,7 @@
+# Fill model + USD prices per 1M tokens from each provider's docs. A live provider needs all three and a key.
+claude:   {name: Claude, stone: Power, color: "#7B3FB5", role: coding, model: claude-sonnet-5-6, key: ANTHROPIC_API_KEY, kind: anthropic, url: "https://api.anthropic.com/v1/messages", price_in: null, price_out: null}
+gpt:      {name: GPT, stone: Mind, color: "#C99A00", role: reasoning, model: "", key: OPENAI_API_KEY, url: "https://api.openai.com/v1/chat/completions", token_field: max_completion_tokens, price_in: null, price_out: null}
+grok:     {name: Grok, stone: Reality, color: "#C62F2F", role: research, model: "", key: XAI_API_KEY, url: "https://api.x.ai/v1/chat/completions", price_in: null, price_out: null}
+gemini:   {name: Gemini, stone: Space, color: "#2364C4", role: multimodal, model: "", key: GEMINI_API_KEY, url: "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", price_in: null, price_out: null}
+deepseek: {name: DeepSeek, stone: Soul, color: "#E8610C", role: math, model: "", key: DEEPSEEK_API_KEY, url: "https://api.deepseek.com/chat/completions", price_in: null, price_out: null}
+kimi:     {name: Kimi, stone: Time, color: "#22864A", role: documents, model: "", key: MOONSHOT_API_KEY, url: "https://api.moonshot.ai/v1/chat/completions", price_in: null, price_out: null}
